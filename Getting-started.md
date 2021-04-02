@@ -1,4 +1,3 @@
-# Getting started
 ### Rename your project
 
 > Not tested after adding models! Make sure to do it early in the project
